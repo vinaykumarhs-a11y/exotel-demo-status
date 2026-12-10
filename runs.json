@@ -2792,7 +2792,61 @@
    },
    "media": null,
    "run_url": "https://github.com/vinaykumarhs-a11y/exotel-demo-tester/actions/runs/48465741001"
+  },
+  {
+   "id": "48636805066-ecc-6x-harmony-bfs-campaign-engg-azureqa-ameyo-net",
+   "system": "ECC 6x (Harmony) · BFS_Campaign",
+   "campaign": "BFS_Campaign",
+   "check": "Agent flow + voicebot transfer",
+   "suite": "schedule",
+   "started": "2026-12-10T20:11:00Z",
+   "duration_s": 212,
+   "status": "fail",
+   "steps": [
+    {
+     "label": "Login",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Open campaign list",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Select BFS_Campaign",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Click Next",
+     "ok": true,
+     "note": "home page loaded"
+    },
+    {
+     "label": "Mark as Available",
+     "ok": true,
+     "note": "status is no longer Unavailable"
+    },
+    {
+     "label": "QA bot connected to main bot (Legs, direct-call fallback)",
+     "ok": true,
+     "note": "Legs bridge: all legs answered and joined"
+    },
+    {
+     "label": "Transferred call reached agent",
+     "ok": false,
+     "note": "No call reached the agent within 150s of connecting the bots (the main bot leg had ended)"
+    }
+   ],
+   "components": {
+    "Agent login": "pass",
+    "Voicebot → agent transfer": "fail",
+    "Agent Assist": "blocked"
+   },
+   "media": null,
+   "run_url": "https://github.com/vinaykumarhs-a11y/exotel-demo-tester/actions/runs/48636805066"
   }
  ],
- "updated": "2026-12-10T03:39:12Z"
+ "updated": "2026-12-10T20:14:32Z"
 }
