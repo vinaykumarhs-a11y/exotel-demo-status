@@ -4844,7 +4844,56 @@
    },
    "media": null,
    "run_url": "https://github.com/vinaykumarhs-a11y/exotel-demo-tester/actions/runs/51966650607"
+  },
+  {
+   "id": "52069274824-ecc-6x-harmony-bfs-campaign-engg-azureqa-ameyo-net",
+   "system": "ECC 6x (Harmony) · BFS_Campaign",
+   "campaign": "BFS_Campaign",
+   "check": "Agent flow + voicebot transfer",
+   "suite": "schedule",
+   "started": "2026-12-27T06:32:16Z",
+   "duration_s": 103,
+   "status": "fail",
+   "steps": [
+    {
+     "label": "Login",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Open campaign list",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Select BFS_Campaign",
+     "ok": true,
+     "note": ""
+    },
+    {
+     "label": "Click Next",
+     "ok": true,
+     "note": "home page loaded"
+    },
+    {
+     "label": "Mark as Available",
+     "ok": true,
+     "note": "status is no longer Unavailable"
+    },
+    {
+     "label": "QA bot connected to main bot (Legs, direct-call fallback)",
+     "ok": false,
+     "note": "place call failed: {\"id\":1,\"result\":{\"content\":[{\"text\":\"Error 500: exotel_voicebot_place_call — upstream service unavailable\",\"type\":\"text\"}],\"isError\":true},\"jsonrpc\":\"2.0\"}"
+    }
+   ],
+   "components": {
+    "Agent login": "pass",
+    "Voicebot → agent transfer": "fail",
+    "Agent Assist": "blocked"
+   },
+   "media": null,
+   "run_url": "https://github.com/vinaykumarhs-a11y/exotel-demo-tester/actions/runs/52069274824"
   }
  ],
- "updated": "2026-12-26T15:17:38Z"
+ "updated": "2026-12-27T06:33:59Z"
 }
